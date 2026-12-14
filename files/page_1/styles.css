@@ -177,7 +177,7 @@
   left:0px;
   top:0px;
   width:486px;
-  height:193px;
+  height:311px;
   background:inherit;
   background-color:rgba(242, 242, 242, 1);
   border-radius:0px;
@@ -188,10 +188,10 @@
 #u5 {
   border-width:0px;
   position:absolute;
-  left:518px;
+  left:533px;
   top:251px;
   width:486px;
-  height:193px;
+  height:311px;
   display:flex;
   transition:none;
   transform-origin:50% 50%;
